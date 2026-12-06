@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Manar Turki Ahmed 👋</h1>
 <h3 align="center">AI Student | Agentic AI | Green AI | NLP | Digital Twins</h3>
-<p align="center">Umm Al-Qura University · GPA 3.94 / 4 (First Class Honours) · Jeddah, Saudi Arabia</p>
+<p align="center">Umm Al-Qura University · Jeddah, Saudi Arabia</p>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/manar-ahmed-163951353/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
