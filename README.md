@@ -1,7 +1,26 @@
-### Hi, I'm Manar 👋
+<h1 align="center">Hi, I'm Manar Turki Ahmed 👋</h1>
+<h3 align="center">AI Student | Agentic AI | Green AI | NLP | Digital Twins</h3>
+<p align="center">Umm Al-Qura University · Jeddah, Saudi Arabia</p>
 
-AI student at Umm Al-Qura University, working on deep learning, computer vision and NLP, with a focus on agentic and green AI.
+<p align="center">
+<a href="https://www.linkedin.com/in/manar-ahmed-163951353/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:Manar.ta00@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
 
-**Tools:** Python · PyTorch · Scikit-learn · Pandas · NumPy · SQL
+---
 
-📫 [LinkedIn](https://www.linkedin.com/in/manar-ahmed-163951353/) · Manar.ta00@gmail.com
+### 🧠 About Me
+I'm a passionate AI student interested in **Deep Learning, Computer Vision, and Natural Language Processing**, with applications in **green AI**, **AI agents** and **explainable AI**.
+I focus on making intelligent systems more **efficient and sustainable**, and on technologies that support **smart cities**.
+
+### 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![OpenCV](https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
