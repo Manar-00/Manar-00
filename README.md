@@ -55,11 +55,4 @@ I focus on making intelligent systems more **efficient and sustainable**, and on
 - UNESCO Conference on the Ethics of Artificial Intelligence
 - LEAP 5
 - ICAN 2026 Conference, **SDAIA**
-
----
-
-### 📈 GitHub Stats
-<p align="center">
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Manar-00&show_icons=true&hide_border=true"/>
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manar-00&layout=compact&hide_border=true"/>
 </p>
