@@ -55,4 +55,3 @@ I focus on making intelligent systems more **efficient and sustainable**, and on
 - UNESCO Conference on the Ethics of Artificial Intelligence
 - LEAP 5
 - ICAN 2026 Conference, **SDAIA**
-</p>
